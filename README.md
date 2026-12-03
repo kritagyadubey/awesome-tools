@@ -1401,6 +1401,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [FujinAI Image Resizer](https://www.fujindeai.com/tools/resize-image) — Resizes product images to exact storefront dimensions using presets or custom pixels, with crop-to-fill or padding. **Free · no account for the standalone resizer · the rest of the FujinAI platform is paid.**
 - [ThumbGlance YouTube Thumbnail Resizer](https://thumbglance.com/youtube-thumbnail-resizer) — Resizes an image to YouTube thumbnail dimensions with Fit, Fill or Stretch and shows the encoded file size before JPG or PNG export. **Free · browser-local processing · no sign-up · JPG, PNG or WebP input up to 25 MiB and 40 megapixels · static images only.**
 - [ImageLean Web Image Optimizer](https://imagelean.com/web-image-optimizer) — Generates multiple WebP widths and matching `<picture>`/`srcset` markup from one image. **Free · no account · AVIF output depends on browser support · set the `sizes` value to match your actual layout.**
+- [ShotEasy](https://shoteasy.fun) — Free browser tools to beautify screenshots and compress, convert and edit images locally, with no uploads or sign-up. **Free · open source (MIT), runs entirely in your browser.**
 
 ### QR codes, barcodes and text tools
 <!-- verified: 2026-10-16 -->
