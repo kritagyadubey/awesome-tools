@@ -977,6 +977,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Simplenote](https://simplenote.com/) — Cross-platform note app where syncing, sharing, version history and backups are completely free. **Free.**
 - [Zim Desktop Wiki](https://zim-wiki.org/) — Free desktop wiki storing pages as plain-text files on your machine. **Open source · Local/offline · GPL-2.0.**
 - [LocArk](https://locark.com/) — Local-first personal workspace for Markdown notes, password records and a quick-capture Inbox across desktop and mobile. **Free tier · proprietary · core notes, password records and Inbox are free with up to two custom password templates · kanban and mind-map creation require Pro.**
+- [Plainer](https://plainer.app/) — Browser workspace for importing, editing and downloading Markdown notes. **Free tier · guest edits stay in the current browser.**
 
 ### Tasks, projects, calendars and habits
 <!-- verified: 2026-10-16 -->
