@@ -1709,6 +1709,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Seterra](https://www.seterra.com) — Free geography map quizzes with 400+ games on countries, capitals, flags, rivers and anatomy, on web and mobile. **Free.**
 - [JeopardyLabs](https://www.jeopardylabs.com) — Build and play Jeopardy-style quiz games online for free with no registration, from millions of shared templates. **Free.**
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Interactive 3D structural railway bridge physics simulator and train load-test puzzle with 55 levels and a built-in level editor. **Free · runs in browser · no account required.**
 
 ### Tutoring and homework help
 <!-- verified: 2026-10-16 -->
