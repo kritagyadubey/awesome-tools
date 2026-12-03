@@ -1381,7 +1381,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [fre:ac](https://www.freac.org) — Free and open-source audio converter and CD ripper for MP3, AAC, FLAC, Opus and more, on all desktop platforms. **Free · Open source · GPL-2.0; includes CD ripper and tag editor.**
 - [Sigil](https://sigil-ebook.com) — Free, open-source multi-platform editor for EPUB 2 and EPUB 3 books with plugins, metadata and validation. **Free · Open source · GPLv3; Calibre already listed for ebook management/conversion.**
 - [Dofun CSV to TSV](https://dofuntools.com/csv/csv-to-tsv) — Converts CSV to TSV in the browser with configurable delimiters, quote characters and header handling. **Free · no account · fields containing a literal tab are rejected, and quoted multiline fields are not supported.**
-- [CTP Studios CSV Import Check](https://brayster302.gumroad.com/csv-import-check) — Finds duplicate IDs, blank IDs and uneven rows in CSV files. **Free · Local/offline · the public page runs a sample; checking your own CSV needs the free $0 Gumroad ZIP, which asks for an email at checkout.**
+- [CTP Studios CSV Import Check](https://brayster302.gumroad.com/csv-import-check) — Finds duplicate IDs, blank IDs and uneven rows in CSV files. **Free · Local/offline · check your own UTF-8 CSV in the browser without signing in. Files stay on your device. The optional offline ZIP requires an email at checkout.**
 
 ### Image conversion, compression and resizing
 <!-- verified: 2026-10-16 -->
