@@ -490,6 +490,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [OpenAlternative](https://openalternative.co/) — Directory of open-source and self-hostable alternatives to popular paid SaaS products. **Free.**
 - [Tooldex](https://tooldex.app/) — AI tools directory that compares free plans, pricing and usage limits, with dated checks linked to the official pricing pages. **Free · no account required to browse · tools listed keep their own limits and pricing.**
 - [AIHOT Free AI Quotas](https://aihot.news/free-tokens) — Tracks free quotas and time-limited offers from AI model providers, with eligibility, expiry and verification dates for each entry. **Free · no account needed to browse · Chinese-language interface; most offers are China-region · provider signup and eligibility rules still apply.**
+- [Free LLM API Hub](https://freellmapihub.com/) — Open dataset of the free tiers and trial credits of LLM API providers, each entry dated and linked to the provider's own docs, with a no-auth JSON API, CSV and llms.txt. **Free · Open source · no account needed.**
 
 ## AI Models and Infrastructure
 
