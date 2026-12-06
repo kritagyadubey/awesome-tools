@@ -726,6 +726,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Locust](https://locust.io) — Scalable load testing framework: define user behaviour in Python and run thousands of concurrent users. **Free · Open source · Local/offline · Alternative to the k6 and Apache JMeter entries already listed.**
 - [webhook.site](https://webhook.site) — Instant temporary public URL that captures incoming HTTP requests; free for quick webhook and API debugging. **Free · Free tier · Temporary endpoint; longer retention and custom domains are paid.**
 
+- [Kunavo AI API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) — Inspect structured API errors from JSON, SDK text, curl responses or SSE events locally to distinguish authentication, quota, rate-limit and stream failures. **Free · No account or API key; inspect redacted responses, not live endpoints.**
+
 ### Databases, SQL playgrounds and clients
 <!-- verified: 2026-10-16 -->
 
