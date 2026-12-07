@@ -1447,6 +1447,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [RegExr](https://regexr.com) — Free browser-based regex tester for JavaScript and PHP/PCRE with live results, tests, cheatsheet and community patterns. **Free · Ad-supported; license not confirmed on official page so not labeled open-source. Distinct from Regex101 (already listed).**
 - [Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset#tracker) — Browser-local Codex weekly countdown with manual /status calibration, usage-versus-time progress and calendar export. **Free · no account, API key or card · Chinese interface; values stay in the browser and manual /status entry is required.**
 - [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) — Checks an address or domain against a 9,203-domain disposable-email blocklist and looks up its mail servers. **Free · no signup · server-backed lookup · flags disposable and non-receiving domains, but does not verify that a mailbox exists.**
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) — Read screen size, viewport dimensions, and device pixel ratio when testing responsive pages. **Free**.
 
 ### Archiving, compression and extraction
 <!-- verified: 2026-10-16 -->
