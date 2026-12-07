@@ -1576,6 +1576,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [HWiNFO](https://www.hwinfo.com/) — Deep hardware analyzer for Windows reporting sensors, temperatures, voltages and component details in real time. **Free · Local/offline · Free for personal use · Free for personal, non-commercial use.**
 - [Scoop](https://scoop.sh/) — Command-line installer for Windows that adds apps without admin prompts, UAC dialogs or PATH clutter. **Free · Open source · Local/offline · Primarily scriptable/portable apps; GUI apps via community buckets.**
 - [FileCat](https://github.com/benny-cz/FileCat) — Multi-panel Windows file manager with built-in viewers, archive browsing, file comparison and deleted-file recovery. **Free · Open source · MIT · the stable release is Windows 11 x64; other platforms are previews.**
+- [Clickless](https://github.com/smresponsibilities/clickless) — Keyboard-driven pointer navigation with two-letter screen grids, Vi-style H/J/K/L movement, and low-level OS hooks. **Open source · source-build only; Windows primary, Linux and macOS experimental.**
 
 ### Linux and macOS utilities
 <!-- verified: 2026-10-16 -->
