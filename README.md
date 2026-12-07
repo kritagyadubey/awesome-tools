@@ -464,6 +464,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [MacWhisper](https://macwhisper.com) — Free-forever Mac app that transcribes lectures, videos and meetings locally with Whisper models. **Free tier · Local/offline · Pro unlocks batch transcription and extras.**
 - [Whisper Web](https://whisperwebfree.com/large-file-transcription) — Transcribes a long local recording in sections in the browser, keeping timestamps and exporting completed sections. **Free · Open source · Local/offline · no account · up to 1 GiB and one hour per file; the first run downloads a model, and refreshing clears unfinished work.**
+- [Whisper AI](https://whisperai.dev/offline-audio-to-text) — Transcribes audio and video in the browser, with editable timestamps and SRT and WebVTT export. **Free tier · Local/offline · no account for local mode · up to 20 minutes and 200 MB per file · first run downloads a model.**
 - [TransToText](https://transtotext.com/) — Converts recorded audio or video to editable, timestamped transcripts with speaker labels and SRT/VTT subtitle downloads. **Free tier · 3 tasks per day, up to 30 minutes per file, one file at a time.**
 
 ### AI website and application builders
