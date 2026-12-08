@@ -1708,6 +1708,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [LingQ](https://www.lingq.com) — Free account tier for learning 53 languages from authentic content, turning unknown words into personal vocabulary lists. **Free tier · Free tier limited by active links; premium removes limits.**
 - [Memrise](https://www.memrise.com) — Free core courses with native-speaker video clips and spaced repetition. **Free tier · Offline packs and extra modes are paid.**
 - [LiveBridge Subtitle Translator](https://play.google.com/store/apps/details?id=local.livebridge.free) — Android app that shows translated captions alongside the recognised speech while you watch a video or livestream. **Free · Android 11+ · contains ads and in-app purchases · needs internet · audio capture must be allowed and automatic captions can lag or contain errors.**
+- [JLPT Read](https://jlptread.com/words/furigana) — Japanese graded reading (JLPT N5–N1) and no-login browser study toolkit including a furigana converter, KanjiVG stroke-order animations, printable PDF worksheets, kana charts, and interactive kana typing practice. **Free · No signup required for tools; optional Pro subscription.**
 
 ### Quizzes, practice and educational simulators
 <!-- verified: 2026-10-16 -->
