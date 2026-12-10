@@ -980,7 +980,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Simplenote](https://simplenote.com/) — Cross-platform note app where syncing, sharing, version history and backups are completely free. **Free.**
 - [Zim Desktop Wiki](https://zim-wiki.org/) — Free desktop wiki storing pages as plain-text files on your machine. **Open source · Local/offline · GPL-2.0.**
 - [LocArk](https://locark.com/) — Local-first personal workspace for Markdown notes, password records and a quick-capture Inbox across desktop and mobile. **Free tier · proprietary · core notes, password records and Inbox are free with up to two custom password templates · kanban and mind-map creation require Pro.**
-- [Plainer](https://plainer.app/) — Notes, documents, files, projects and a calendar in one workspace, with guest edits of the sample note kept in the browser. **Free tier · account for the full workspace · assistant use shares a free capacity pool · Pro is $8/month with its own allowance and still has daily and monthly caps.**
+- [Plainer](https://plainer.app/try/from-awesome-tools) — Notes, documents, files, projects and a calendar in one workspace, with guest edits of the sample note kept in the browser. **Free tier · account for the full workspace · assistant use shares a free capacity pool · Pro is $8/month with its own allowance and still has daily and monthly caps.**
 
 ### Tasks, projects, calendars and habits
 <!-- verified: 2026-10-16 -->
