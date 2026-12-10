@@ -1889,6 +1889,8 @@ Lesser-known tools that quietly solve a real problem. All verified to the same s
 - [Poople Solver](https://pooplepractice.com/solver/) — Reveals a letter hint, the next valid move or a shortest route from a supported four-letter word to POOP. **Free · no signup · only English four-letter words in the tool's dictionary.**
 - [Agent Desk](https://yellowstake.com/tools/agent-desk) — Tells US insurance agents whether they can call, autodial or text a lead and cites the rule behind each answer. **Free · Open source · MIT code with CC BY 4.0 rules data · no account · a planning aid for US outreach, not legal advice.**
 
+- [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — Browser extension that records viewing and reading progress in local history with optional tracker synchronization. **Open source · GPL-3.0; source build required, prelaunch.**
+
 ## Popular Free Alternatives
 
 Where a credible free substitute exists for a product people usually pay for:
