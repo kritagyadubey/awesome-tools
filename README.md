@@ -1357,6 +1357,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Smallpdf](https://smallpdf.com/) — Polished web suite for compressing, converting, signing and editing PDFs. **Free tier · daily usage limits.**
 - [PDF Arranger](https://github.com/pdfarranger/pdfarranger) — Drag-and-drop desktop app for reordering, rotating, cropping and merging PDF pages. **Open source · Local/offline.**
 - [OpenP7M](https://openp7m.com/en/) — Opens PDFs inside P7M containers and supported Italian FatturaPA FPR12/FPA12 invoices in the browser. **Limited free · full previews are watermarked; single-file export costs €1.99; batch processing needs an account; local integrity checks do not validate certificate trust, revocation or legal signature validity.**
+- [OmniMice](https://omnimice.com/) — 30 browser tools covering local EXIF/GPS/PDF metadata scrubbing, CSV cleaning, Parquet DuckDB SQL, audio waveform trimming, laser kerf SVG box generation, SVG-to-STL extrusion, and cost calculators. **Free · Local/offline for 28 tools · no signup or uploads.**
 
 - [PDFsam Basic](https://www.pdfsam.org) — Free and open-source desktop app to split, merge, rotate and encrypt PDFs; files never leave your computer. **Free · Open source · Local/offline · AGPL. PDFsam Visual is a separate 14-day trial and excluded.**
 - [PDF2WEB](https://pdf2web.org/pdf-to-link/) — Turns a PDF into an expiring browser-reading link, with an optional password. **Free tier · no signup · 50 MiB per PDF · expiry from 1 to 168 hours.**
