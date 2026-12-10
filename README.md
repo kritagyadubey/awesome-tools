@@ -1393,6 +1393,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 <!-- verified: 2026-10-16 -->
 
 - [Squoosh](https://squoosh.app/) — Compresses and compares images in the browser with side-by-side sliders and modern codecs. **Free · Local/offline processing · single-file workflow.**
+- [Image Optimizer](https://radarmakers.com/tools/image-optimizer) — Compresses PNG, JPEG and WebP images toward a target file size, compares results and downloads a ZIP with a CSV report. **Free · no account · no upload.**
 - [IrfanView](https://www.irfanview.com/) — Fast image viewer and batch converter with a huge format and plugin list. **Free for personal use · Windows only.**
 - [XnConvert](https://www.xnview.com/en/xnconvert/) — Batch image converter and processor supporting 500+ formats and actions. **Free for personal use · cross-platform.**
 - [TinyPNG](https://tinypng.com/) — Compresses PNG, JPEG and WebP images with smart lossy optimization. **Free tier · monthly compression limits on the web tool.**
