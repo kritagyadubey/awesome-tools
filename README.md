@@ -1651,6 +1651,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [GeoGebra](https://www.geogebra.org/) — Dynamic math app bundling graphing, geometry, algebra, CAS and probability tools. **Open source · cloud saving needs an account.**
 
 - [AoPS Alcumus](https://artofproblemsolving.com/alcumus) — Art of Problem Solving's 100% free adaptive practice system that tailors math questions to each student's ability level. **Free.**
+- [Dihybrid cross calculator](https://crosscalc.com/) — Builds the gametes and 4×4 Punnett square for a two-gene cross and shows genotype and phenotype ratios, with a worked Mendel 9:3:3:1 example and a shareable link. **Free · no account · assumes independent assortment (no linkage).**
 
 ### Research paper search and discovery
 <!-- verified: 2026-10-16 -->
