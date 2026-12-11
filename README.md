@@ -938,6 +938,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Mailchimp](https://mailchimp.com/) — Email campaigns, automations, signup forms and audience segmentation. **Free tier · contact and monthly-send caps, branding included.**
 - [Brevo](https://www.brevo.com/) — Email, SMS and marketing automation with a generous daily email allowance. **Free tier · 300 emails/day.**
 - [HubSpot CRM](https://www.hubspot.com/products/crm) — Free customer-relationship platform with contacts, deals, email tracking and pipelines. **Free tier · advanced hubs paid.**
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) — Connect an AI agent to a shared CRM to organise leads, track deals and manage prospect lists. **Free tier · account required, enrichment and advanced campaign features cost extra.**
 - [Twenty](https://twenty.com/) — Open-source CRM alternative to Salesforce you can self-host or use on their cloud. **Open source · managed cloud charges per seat.**
 - [tawk.to](https://www.tawk.to/) — Live chat widget and helpdesk you can add to any website. **Free · staffed agents and some add-ons are paid.**
 - [Buttondown](https://buttondown.com/) — Developer-friendly newsletter platform with a free allowance and a clean writing UI. **Free tier · subscriber and send caps on free.**
