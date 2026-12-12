@@ -1420,6 +1420,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [QRCode Monkey](https://www.qrcode-monkey.com) — Free static QR code generator with logos, colors and vector export; codes never expire and have no scan limits. **Free · Logo files uploaded; images cached 24h. Dynamic codes are a separate paid product.**
 - [Appy Branded QR Code Generator](https://appy.to/tools/qr-code-generator) — Creates static QR codes for HTTPS links with custom colors, shapes, and a center logo. **Free · No signup · PNG, SVG, or WebP at 1024 px.**
+- [QR Tool Lab](https://qrtoollab.pages.dev/svg-qr-code-generator/) — Generates static SVG QR codes and calculates the module size and clear border for a chosen print width. **Free · no signup or watermark, static codes have a fixed destination.**
 
 ### Hashing, metadata and encoding
 
