@@ -1438,6 +1438,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Chinese Calendar Explorer](https://chinesefortunetools.com/chinese-calendar/) — Looks up the Chinese lunar date, zodiac and solar term for any Gregorian date from 1900 to 2100. **Free · no account required.**
 - [OwnerFreeTools Acquisition Payback Calculator](https://ownerfreetools.onrender.com/) — Estimates business-acquisition payback after accounting for the cost of replacing the owner's work and a profit-downside scenario. **Free · client-side calculator, no account · the separate full toolkit is paid.**
 - [Size on Me](https://sizechart2.com/size-charts/) — Converts a size label or body measurements into regional clothing-size equivalents with the matched chart row and an explanation. **Free · no account · matches the site's reference charts; individual garment cuts can differ.**
+- [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for the US, UK and Germany. **Free · manual calculator is unlimited and requires no account; optional live sold-price lookups share a five-search daily allowance.**
 
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
