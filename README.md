@@ -911,6 +911,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [XML-Sitemaps.com](https://www.xml-sitemaps.com) — Free online sitemap generator for sites with up to 500 pages, with no registration required. **Free tier · Up to 500 pages per sitemap.**
 - [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) — Audits websites, generates structured data and estimates AI search visibility from inside Claude Code. **Free · Open source · MIT · requires Claude Code access; optional data integrations have separate provider terms.**
 - [SocialTrends](https://socialtrends.app/country/IN) — Shows Google searches, YouTube videos and X topics in separate charts for a chosen country so creators can see what is drawing attention. **Free · no account for public charts · coverage is limited to the sources and observation times shown on the page.**
+- [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics/pricing) — EU-hosted website analytics with cookieless traffic tracking and custom events. **Free tier · 1 website, 10,000 page views and events per month, 30 days of retention, account required.**
 
 ### Uptime monitoring, DNS and domains
 <!-- verified: 2026-10-16 -->
@@ -932,6 +933,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [DuckDNS](https://www.duckdns.org) — Free dynamic DNS service that points a chosen subdomain at your changing IP address. **Free · Sponsor-funded, no paid plan.**
 - [is-a.dev](https://is-a.dev) — Free subdomain service for developers; claim a name by opening a GitHub pull request. **Free · Promised to stay free; DNS hosting included.**
 - [SiteWatcher](https://github.com/NikKurkov/sitewatcher) — Self-hosted monitor for website uptime, response times, TLS certificate expiry and domain registration expiry. **Free · Open source · MIT · you run it on your own server.**
+- [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring/pricing) — Hosted uptime checks with alerts and a public status page. **Free tier · 10 HTTP, ping or TCP monitors every 5 minutes from Germany, 1 status page, account required.**
 
 ### Email marketing, CRM and customer support
 
