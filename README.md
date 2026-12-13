@@ -1888,6 +1888,7 @@ Lesser-known tools that quietly solve a real problem. All verified to the same s
 - [SpeakerEject Stereo Speaker Test](https://speakereject.com/speaker-test/) — Plays separate left and right reference signals so you can confirm where stereo audio is routed. **Free · no account or microphone · a listening check only; it cannot measure speaker performance.**
 - [Poople Solver](https://pooplepractice.com/solver/) — Reveals a letter hint, the next valid move or a shortest route from a supported four-letter word to POOP. **Free · no signup · only English four-letter words in the tool's dictionary.**
 - [Agent Desk](https://yellowstake.com/tools/agent-desk) — Tells US insurance agents whether they can call, autodial or text a lead and cites the rule behind each answer. **Free · Open source · MIT code with CC BY 4.0 rules data · no account · a planning aid for US outreach, not legal advice.**
+- [PeekVoya](https://peekvoya.com/) — Browse public Facebook profiles, posts, photos, and reels and download available videos. **Free · no account · results depend on public content availability.**
 
 ## Popular Free Alternatives
 
