@@ -1447,6 +1447,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [RegExr](https://regexr.com) — Free browser-based regex tester for JavaScript and PHP/PCRE with live results, tests, cheatsheet and community patterns. **Free · Ad-supported; license not confirmed on official page so not labeled open-source. Distinct from Regex101 (already listed).**
 - [Jvlang AI Codex Usage Tracker](https://jvlangai.com/codex-reset#tracker) — Browser-local Codex weekly countdown with manual /status calibration, usage-versus-time progress and calendar export. **Free · no account, API key or card · Chinese interface; values stay in the browser and manual /status entry is required.**
 - [BounceNot Disposable Email Checker](https://bouncenot.com/disposable-email-checker) — Checks an address or domain against a 9,203-domain disposable-email blocklist and looks up its mail servers. **Free · no signup · server-backed lookup · flags disposable and non-receiving domains, but does not verify that a mailbox exists.**
+- [AutoCat](https://autocatsol.com/dev/) — Free browser-only developer utilities (JWT and Base64 decoders, JSON formatter and diff, regex tester, cron parser, SQL formatter, PDF page tools) that run in the tab with no account and no file upload. **Free · no signup or wallet connection; pasted tokens and files stay in the browser; the same site also hosts a free Solana token scanner that reads public chain data.**
 
 ### Archiving, compression and extraction
 <!-- verified: 2026-10-16 -->
