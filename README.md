@@ -321,6 +321,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 > Learning an app or language from scratch? See [Education, Research and Knowledge](#education-research-and-knowledge) for courses, flashcards and practice platforms.
 
 - [Immersive Translate](https://immersivetranslate.com) — Free bilingual translator for websites, PDFs and video subtitles that shows original and translation side by side. **Free · Pro adds extras.**
+- [TwinRead](https://twinread.cloud/en/pubmed-reading) — Chrome extension for reading PubMed abstracts and PMC full text with the original and translation displayed together, including Vietnamese. **Free tier · Basic translation requires a supported Chrome device and language pair; cloud AI uses credits.**
 
 ### AI data analysis, spreadsheets and documents
 
