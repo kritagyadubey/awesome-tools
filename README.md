@@ -1015,6 +1015,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [Todoist](https://todoist.com/) — Task manager with projects, labels, natural-language dates and filters. **Free tier · project, filter and reminder counts capped.**
 - [Trello](https://trello.com/) — Kanban boards built from lists, cards, checklists and Butler automation. **Free tier · limited boards per workspace and automation runs.**
+- [Standup Tools](https://standup.tools/) — Facilitates live team standups with a shared speaker lineup and optional task-tracker boards. **Free tier · unlimited names-only standups; five tracker standups and one retrospective per team each month.**
 - [Google Calendar](https://calendar.google.com/) — Web and mobile calendar with shared calendars, reminders and meeting booking. **Free · account required.**
 - [Reclaim](https://reclaim.ai/) — AI calendar that auto-schedules your tasks, habits and focus time around meetings. **Free tier · limited connected calendars and smart features.**
 - [Loop Habit Tracker](https://github.com/iSoron/uhabits) — Minimal habit tracker with streaks, flexible reminders and history graphs. **Open source · Android-focused.**
