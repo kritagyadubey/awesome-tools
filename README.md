@@ -1511,6 +1511,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Vodka GTA Hardware Checker](https://vodkagta.com/#checker) — Uses GPU family, VRAM, CPU instruction support and operating system to suggest starting graphics settings for the Vodka compatibility layer. **Free tier · no account or install for the checker · optional paid frame-time analysis is separate.**
 - [SoldFetch eBay Fee & Profit Calculator](https://soldfetch.com/tools/ebay-fee-profit-calculator) — Estimates eBay selling fees, net profit, margin and break-even price for the US, UK and Germany. **Free · manual calculator is unlimited and requires no account; optional live sold-price lookups share a five-search daily allowance.**
 - [MyDramaDB KST Converter](https://mydramadb.com/kst-converter) — Converts Korean broadcast times to and from a selected time zone and shows announced episode times with local dates. **Free · no account required.**
+- [WoodCutCalc](https://woodcutcalc.com/) — Optimizes 4x8 plywood, MDF and sheet-goods guillotine cuts in the browser with blade kerf, grain lock and vector PDF cut sheets, alongside 14 woodworking calculators (board feet, stair stringers, cabinet cut lists, shelf sag and miter angles). **Free · all 15 client-side calculators, CSV paste import and PDF cut sheets are unlimited with no account · optional cloud project sync and multi-sheet shop packets are paid.**
 
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
