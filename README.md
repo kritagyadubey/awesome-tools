@@ -1330,6 +1330,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Clipchamp](https://clipchamp.com) — Browser and Microsoft editor with stock assets and a screen recorder. **Free tier · Free tier exports 1080p without watermark; premium stock and 4K are paid.**
 
 - [VHS Filter](https://vhsfilter.com/) — Adds VHS tape effects to photos and short videos in the browser. **Free · video exports up to 1280 pixels wide; no watermark.**
+- [SpokesX Short-Form Video Safe-Zone Checker](https://www.spokesx.com/tools/short-form-video-specs-checker) — Previews TikTok, Instagram Reels and YouTube Shorts 9:16 UI overlay safe zones, presenter eye-line framing, caption fold truncation and 16:9 player clearance in the browser. **Free · no signup · planning and framing previewer only; SpokesX's hosted AI video generation studio requires a paid subscription.**
 - [Valmera Color Grader](https://valmera.io/tools/color-grade-video) — Applies a look to a local clip in the browser and exports the grade as a reusable 3D .cube LUT for other editors. **Free · no signup · local export limited to 2 minutes and 1920 px on the long edge · Valmera's hosted AI editing agent requires a subscription.**
 
 ### Screen recording and live streaming
