@@ -1957,6 +1957,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [LinuxLinks](https://www.linuxlinks.com/) — Directory of Linux software, alternatives and hidden gems across categories. **Free.**
 - [Stack Credits](https://creditable.vc/startup-credits-by-stack) — Checks npm and Python dependency files in the browser, groups matches by provider and links to startup credit programs. **Free · no account or upload · 250 package names across 48 programs · up to 24 files and 512 KiB each · eligibility checked separately.**
 - [GitSteam](https://gitsteam.51winwin.com/en/) — Bilingual directory that showcases creative GitHub projects with demos, guides and charts, saving favourite projects to a browser-local or synced wishlist. **Free · browsing and official download links need no account; sign in to sync saved projects across devices.**
+- [Awesome Open Source Apps](https://github.com/open-lists/awesome-open-source-apps) — Curated list of open-source desktop and mobile apps for macOS, Windows, Linux, Android and iOS, with links to each app's website and source repository. **Open source.**
 
 ### Health, finance and everyday organization
 <!-- verified: 2026-10-16 -->
