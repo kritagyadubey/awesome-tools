@@ -1482,6 +1482,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [DataHub HEIC to JPG](https://datahub.ac.cn/tools/heic-to-jpg/) — Converts multiple HEIC photos to JPG in the browser and downloads the results together in one ZIP. **Free · no account required · processed in the browser.**
 - [AVIFCrate](https://avifcrate.com/) — Batch-converts 8-, 10- and 12-bit AVIF images to JPEG in the browser, with quality and background controls. **Free · Local/offline · HDR becomes 8-bit JPEG; animated AVIF exports its first frame.**
 - [Picslimly](https://picslimly.com/) — Local browser image toolkit for compressing PNG, JPEG and WebP images to target sizes from 20 KB to 2 MB, resizing, converting formats, batch ZIP/Base64, transparent signature PNGs and a local watermark remover. **Free · Local/offline · no account or uploads; very large images depend on device memory.**
+- [SnapShrink](https://snapshrink-tools.pages.dev) — 189 browser-only image tools for compressing, converting, resizing, cropping, padding to 1:1, 4:5, 16:9 or 9:16 without cropping, and 300 DPI passport and visa photos; all processing runs in the browser with no upload. **Free · Local/offline · no account or watermark · offline PWA · re-encoding strips EXIF/GPS.**
 
 ### QR codes, barcodes and text tools
 <!-- verified: 2026-10-16 -->
