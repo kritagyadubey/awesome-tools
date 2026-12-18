@@ -1314,6 +1314,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Tiled](https://www.mapeditor.org/) — General-purpose tile map editor that exports maps to many engines. **Open source.**
 - [Piskel](https://www.piskelapp.com/) — Browser and desktop pixel-art editor for sprites, spritesheets and animated GIFs. **Open source.**
 - [PixelArtHive](https://pixelarthive.com/) — Browser converter that turns reference images into pixel art on a controlled grid and resizes existing sprites without blur. **Free · no account required; image processing runs locally.**
+- [SpriteAI Pixel Art Resizer](https://spriteai.io/pixel-art-resizer) — Nearest-neighbor pixel art scaling with synchronized PNG and atlas JSON coordinates. **Free · Local/offline · no account required for the standalone tool.**
 - [PICO-8](https://www.lexaloffle.com/pico-8.php) — Fantasy console with built-in code, sprite, map and sound editors for tiny 32K games. **Limited free · the desktop console costs money; the web Education Edition lacks exporters.**
 - [Kenney](https://kenney.nl/assets) — Huge packs of CC0 game assets: sprites, tiles, UI, sounds and 3D models. **Free · CC0, no attribution required.**
 - [OpenGameArt](https://opengameart.org/) — Repository of free music, sprites, sounds and 3D models published under open licences. **Free · licences vary per asset.**
