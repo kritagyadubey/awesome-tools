@@ -432,6 +432,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [YouTranscripts](https://www.youtranscripts.com/) — Reads, searches, translates and exports available captions from supported YouTube videos. **Free · captions depend on the source video · a free account is required for AI summaries.**
 - [Whisper](https://github.com/openai/whisper) — OpenAI's speech-to-text model you can run yourself for offline transcription and translation. **Open source · Open weights · Local/offline.**
 - [AnyScript](https://anyscript.app/) — Turns supported public video links and uploaded media into timestamped transcripts that can be reviewed and exported as TXT, SRT or WebVTT. **Free tier · free account required · daily allowance of two video analyses · Plus and Pro plans are paid.**
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/) — Gets a YouTube video's timestamped transcript from its captions, with a Chrome extension, a REST API and an MCP server for AI assistants. **Limited free · a few transcripts a day without an account · TXT, SRT and VTT downloads need a free account · API and AI features use credits, paid plans from $5/month.**
 
 ### AI music and sound generation
 
