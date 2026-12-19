@@ -1540,6 +1540,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [LotMargin](https://lotmargin.appreciativebeetle128.chatgpt.site/) — Finds the lowest bundle price and largest whole-percent discount that preserve a target margin after packing, shipping and selling fees. **Free · no login · single bundle in USD with inputs kept in the browser; estimates exclude taxes and returns, and the $9 offline batch edition is on a waitlist.**
 - [WoodCutCalc](https://woodcutcalc.com/) — Optimizes 4×8 sheet and linear lumber cut lists with blade kerf, grain direction and PDF cut sheets, alongside board-foot, stair, cabinet, shelf-sag, miter and epoxy calculators. **Free · no account · core local calculators, CSV paste imports and vector PDF/part-label exports are free with unlimited runs; cloud sync and batch shop packets are paid.**
 - [Automation Cost Calculator](https://k0rgg.github.io/automation-cost-calculator/) — Estimates monthly Zapier tasks, Make credits and n8n executions for one workflow and compares them with plan limits and fees you enter. **Free · browser-only, no account · standard operations only, excludes AI tokens, runtime charges and overage pricing; plan limits and prices are manual; paid multi-workflow planner and reviews are separate.**
+- [LockerCheck](https://lockerchecker.site/) — Search a public Fortnite cosmetic catalog and review recorded single-item V-Bucks prices, no Epic login required. **Free · no account required.**
 
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
