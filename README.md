@@ -309,6 +309,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [Granola](https://www.granola.ai) — AI meeting notepad that writes notes from your own computer audio; unlimited free notes. **Free tier · Notes older than 30 days are paywalled.**
 - [echo99](https://www.echo99.app/) — AI call recorder and note taker that transcribes and summarizes meetings on your Mac. **Free · Local/offline · macOS 15+ · offline use requires a model download.**
+- [ReMynd](https://remyndai.com) — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. **Freemium · MCP support on the free plan.**
 
 ### AI translation and language learning
 <!-- verified: 2026-10-16 -->
