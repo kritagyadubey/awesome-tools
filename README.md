@@ -1826,6 +1826,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [JLPT Read](https://jlptread.com/words/furigana) — Japanese graded reading (JLPT N5–N1) and a no-login browser study toolkit with a furigana converter, KanjiVG stroke-order animations, printable PDF worksheets, kana charts and kana typing practice. **Free · no signup required for tools · optional Pro subscription.**
 - [Parle French Vowel Trainer](https://getparle.app/french-vowel-trainer/) — Compare 14 French vowel targets with IPA, audio and mouth-position cues, then try a six-question listening round. **Free · no account or microphone · the quiz uses isolated synthetic vowels.**
 - [HSKTest public HSK 1 grammar practice](https://www.hsktest.online/hsk-1-grammar-guide#practice) — Reviews three original beginner Chinese sentence patterns and answers three browser-scored questions with visible explanations. **Limited free · no account for these three questions and explanations · wider course and member drills have separate access · supplementary practice, not an official HSK exam.**
+- [lingoXpress](https://www.lingoxpress.com/) — Vocabulary games for about 60 languages, from crosswords and hangman to arcade-style spelling games, most playable without an account. **Free · optional paid subscription.**
 
 ### Quizzes, practice and educational simulators
 <!-- verified: 2026-10-16 -->
