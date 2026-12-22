@@ -1841,6 +1841,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [RhythmDictation](https://rhythmdictation.com/) — Browser rhythm-dictation trainer: listen to two-bar 4/4 rhythms, notate them on paper and check the solution, with metronome, interval and piano tools on the same site. **Limited free · quarter-note dictations work without an account; harder levels need the paid Maestro plan.**
 - [Maze Creator](https://maze-creator.com/) — Generates printable mazes from 5×5 to 50×50 with Easy, Medium or Hard difficulty, optional solution paths and PNG export in the browser. **Free · no account · ad-supported.**
 - [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Builds and load-tests 3D railway bridges in the browser with stress-colour physics, slow-motion failure replays, 60 levels, a sandbox and a built-in level editor. **Free · runs in browser with no account · ad-supported and also available on Google Play.**
+- [Cognitive Bias Test](https://cv.cm/en/tests/cognitive-bias/) — Twelve short scenes where you name the cognitive bias at work, with every answer explained and the research cited. **Free · no account · nine languages.**
 
 ### Tutoring and homework help
 <!-- verified: 2026-10-16 -->
