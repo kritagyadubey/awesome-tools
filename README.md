@@ -1361,6 +1361,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Free Video Converter](https://free-video-converter.web-free.site/) — Converts MOV, MKV, WebM, AVI and MP4 files to MP4 inside the browser with ffmpeg.wasm; no upload, no account. **Free · Local/offline processing · ad-supported.**
 - [MediaTranscode2](https://mediatranscode.vercel.app/) — Converts MP4, MOV and MKV clips to MP4 and lets guests preview and download the output. **Free · guest access · server uploads up to 750 MiB and one hour · clips up to 100 MiB and ten minutes can be compressed on-device; larger jobs use a shared FFmpeg queue.**
 - [Caption Proof](https://proofwork-desk.pages.dev/captions/) — Replaces one recurring phrase or name in a single UTF-8 SRT file with per-cue review and exports a copy that keeps the original timestamps. **Free tier · no account · one SRT up to 2 MB and one replacement pair per pass; batch editing for multiple files is a separate paid edition.**
+- [Qiayan Rolling WebVTT Transcript](https://tools.qiayanai.com/tools/rolling-vtt-transcript/) — Removes repeated text across adjacent rolling WebVTT cues and exports a plain text transcript with optional timestamps. **Free · no account · up to 2 million characters.**
 
 ### Audio editing, music production and podcasting
 <!-- verified: 2026-10-16 -->
