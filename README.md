@@ -1541,6 +1541,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [WoodCutCalc](https://woodcutcalc.com/) — Optimizes 4×8 sheet and linear lumber cut lists with blade kerf, grain direction and PDF cut sheets, alongside board-foot, stair, cabinet, shelf-sag, miter and epoxy calculators. **Free · no account · core local calculators, CSV paste imports and vector PDF/part-label exports are free with unlimited runs; cloud sync and batch shop packets are paid.**
 - [Automation Cost Calculator](https://k0rgg.github.io/automation-cost-calculator/) — Estimates monthly Zapier tasks, Make credits and n8n executions for one workflow and compares them with plan limits and fees you enter. **Free · browser-only, no account · standard operations only, excludes AI tokens, runtime charges and overage pricing; plan limits and prices are manual; paid multi-workflow planner and reviews are separate.**
 
+- [SeatingChartPlan Table Capacity Calculator](https://seatingchartplan.com/free-tools/table-capacity-calculator) — Browser-based event and banquet table calculator for 60"/72" round, rectangular banquet, crescent, and dedicated head-table layouts with room footage and aisle-clearance estimates. **Free · No account required; runs in the browser with no usage caps.**
+
 ### Developer web utilities
 <!-- verified: 2026-10-16 -->
 
