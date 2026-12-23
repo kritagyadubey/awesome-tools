@@ -979,6 +979,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 - [Buffer](https://buffer.com/) — Schedule and publish posts to multiple social networks from one queue. **Free tier · a few connected channels and scheduled posts.**
 - [Metricool](https://metricool.com/) — Plan, analyse and report on social accounts with a calendar and competitor tracking. **Free tier · 1 brand and limited history.**
+- [BulkPublish](https://www.bulkpublish.com) — Schedules and publishes posts to 15 social networks from one composer and calendar. **Free tier · 3 accounts (1 per platform), 1 post per day and 3 scheduled posts; X posts use paid credits.**
 - [Zapier](https://zapier.com/) — Connects thousands of apps into automated multi-step workflows. **Free tier · 100 tasks/month, 5 Zaps, 2-step workflows only.**
 - [Make](https://www.make.com/) — Visual scenario builder that routes and transforms data between apps and APIs. **Free tier · monthly operation allowance and active-scenario cap.**
 - [n8n](https://github.com/n8n-io/n8n) — Workflow automation with 400+ integrations and AI agent nodes, free when self-hosted. **Open source · fair-code license · hosted cloud is paid.**
