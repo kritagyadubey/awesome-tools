@@ -1095,6 +1095,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Rclone](https://rclone.org/) — Command-line tool syncing and backing up files with 70+ cloud storage providers. **Open source · Free.**
 - [Ditto Clipboard](https://github.com/sabrogden/Ditto) — Clipboard manager for Windows with a persistent searchable history. **Open source · GPL-3.0.**
 
+- [AiBOX](https://aibox.im/) — Portable single-file Windows and macOS installer that downloads, verifies, and configures 48 desktop AI apps with guided setup. **Free tier · activation code per device (free codes via site) · Windows and macOS.**
+
 ### Video calls and collaboration
 <!-- verified: 2026-10-16 -->
 
