@@ -1835,6 +1835,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Quizizz](https://quizizz.com/) — Self-paced quizzes and lessons with reports for teachers and trainers. **Free tier · advanced reports and some features paid.**
 
 - [Seterra](https://www.seterra.com) — Free geography map quizzes with 400+ games on countries, capitals, flags, rivers and anatomy, on web and mobile. **Free.**
+- [Quizoly](https://quizoly.com/en) - Multiple-choice quizzes on capitals, flags, currencies, science and history, each with a full answer key and a one-line explanation per question, in six languages. **Free tier · no account for free quizzes, optional paid pass unlocks extra quizzes.**
 - [JeopardyLabs](https://www.jeopardylabs.com) — Build and play Jeopardy-style quiz games online for free with no registration, from millions of shared templates. **Free.**
 - [TheoremOS Lean 4 practice](https://app.theoremos.top/practice.html?lang=en) — Compare two proofs about adding zero and replay how Lean checks a repair. **Free · saved replay · no account or API key required.**
 - [Jingxuan Fuye — Side-Project Direction Check](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/) — Five-question quiz that maps your time, budget, skills and customer access to three side-project directions with linked case notes. **Free · no login · Simplified Chinese · rule-based, not an earnings test · the site records usage events and some linked case posts sit in a paid community.**
