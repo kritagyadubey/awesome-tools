@@ -1430,6 +1430,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [ProofCove](https://proofcove.pages.dev/proof-sheet/) — Creates a fillable client approval PDF with artwork, shop branding and a single decision for the entire revision. **Free tier · local PDF creation without signup or watermark · up to three PDF pages or one image, 40 MB per file · hosted review workflow has a separate free one-job limit and optional Studio plan.**
 - [Get Compress PDF to 200KB](https://getcompresspdfto200kb.com/compress-pdf-to-200kb/) — Compresses PDFs in the browser toward a fixed 200,000-byte target and reports the actual result size before download. **Free · no account for compression · best-effort output can exceed the target; review every page and the receiving form's requirements.**
 - [PdfTableKit](https://pdftablekit.com/) — Selects tables in selectable-text PDFs, lets you proofread the extracted grid against the source page and exports XLSX in the browser. **Free tier · no account · 3 text pages per UTC day and up to 12 MB per file; no OCR for image-only scans; one-time page packs are paid.**
+- [XGC PDF Compressor](https://xgc.ai/tools/pdf-compressor/) — Compresses a PDF toward a target file size such as 200 KB or 1 MB in the browser, with a preview of every output page. **Free · no signup · files stay in the browser · up to 20 MB and 20 pages.**
 
 ### OCR and document scanning
 <!-- verified: 2026-10-16 -->
