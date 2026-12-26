@@ -504,6 +504,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [AIHOT Free AI Quotas](https://aihot.news/free-tokens) — Tracks free quotas and time-limited offers from AI model providers, with eligibility, expiry and verification dates for each entry. **Free · no account needed to browse · Chinese-language interface; most offers are China-region · provider signup and eligibility rules still apply.**
 - [Free LLM API Hub](https://freellmapihub.com/) — Open dataset of the free tiers and trial credits of LLM API providers, each entry dated and linked to the provider's own docs, with a no-auth JSON API, CSV and llms.txt. **Free · Open source · no account needed.**
 - [FreeAI Go](https://www.freeaigo.com/) — English and Chinese AI tool directory with side-by-side comparison, local favorites and shortlist export. **Free · no account needed to browse · 30 curated resources; listed providers have their own accounts and usage limits.**
+- [TokenFind](https://tokenfind.cn/) — Chinese directory comparing free quotas and API pricing across 330+ AI model providers, with prices linked back to official pages. **Free · no account needed to browse; listed providers have their own signup and limits.**
 
 ## AI Models and Infrastructure
 
@@ -1978,6 +1979,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Beard Style Finder](https://beardstyles.org/beard-style-finder) — Answers a short questionnaire about face shape, beard growth and upkeep to produce a shortlist for a trim or a barber visit. **Free · browser-based · no account or photo needed for the questionnaire · the separate AI photo preview requires an account and credits.**
 - [Invoice Follow-Up Draft](https://krtx-dev.github.io/invoice-followup-draft/) — Creates an editable payment reminder from an invoice number, outstanding amount, client name and due date entirely in the browser. **Free · Local/offline · no login, ads or tracking · drafts text only; it does not send reminders, track invoices or process payments · source is public but no open-source licence is declared.**
 - [Health Vietnam Clinical Calculators](https://healthvietnam.com/en/tools) — 41 browser-private clinical, lab-result and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, PHQ-9/GAD-7) paired with an open 15-language health directory, 5 SKILL.md agent skills and a zero-auth Remote MCP server. **Free · no account, API key or card · CC BY 4.0 directory and skills · informational only, not medical advice.**
+- [HaoMaCha](https://zangxixitech.cn/) — Checks whether a Chinese phone number carries a spam/marketing label before you call or clear it. **Free lookup · Chinese-language interface; label clearing is a paid third-party service.**
+- [HaoTongCha](https://524900.xyz/) — Pre-submission format check and guidance for Chinese phone two-factor and legal-representative number verification paperwork. **Free · Chinese-language interface; pre-check only, it does not make a consistency determination.**
 
 ## Hidden Gems
 <!-- verified: 2026-10-16 -->
