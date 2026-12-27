@@ -630,6 +630,8 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 
 ## Programming and Developer Tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (MIT).
+
 ### Code editors and IDEs
 <!-- verified: 2026-10-16 -->
 
