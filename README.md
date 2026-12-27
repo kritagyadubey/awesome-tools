@@ -572,6 +572,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [OSTUM Desktop](https://ranis2023.github.io/ostum-desktop/en/) — Windows app for chatting with a local Qwen-based model and reading the time and room number from a photographed note. **Free · Local/offline · Windows x64 · Russian interface with English setup guides · a full first installation downloads about 13.4 GB of models.**
 - [QuelLLM VRAM Calculator](https://quelllm.fr/calculateur-vram) — Estimates the GPU memory needed for a local language model from its parameter count, quantization and context length. **Free · no account · French interface · estimates are indicative and do not measure your GPU.**
 - [Living Planet AI Simulation](https://tpecka180.github.io/living-planet/en/) — Free Windows civilization simulator where autonomous states use locally running GGUF language models to decide economics, diplomacy, technology, resources and warfare. **Free · Local/offline · Windows desktop · requires compatible hardware and a GGUF model · custom source-available licence, not open source; commercial redistribution not permitted.**
+- [LocalModel.fit](https://localmodel.kasumi-lab.duckdns.org) — Deterministic calculator that checks whether an open-weight model fits your machine, with memory breakdowns, quantization recommendations, and shareable fit cards. **Free · no account required · estimates only; no uploads or model downloads.**
 
 ### AI frameworks, fine-tuning and evaluation
 <!-- verified: 2026-10-16 -->
