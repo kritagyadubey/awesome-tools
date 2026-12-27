@@ -883,6 +883,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Google Sites](https://sites.google.com/) — Simplest possible site builder, bundled free with a Google account. **Free · very limited styling and no custom domains on the free tier.**
 - [Neocities](https://neocities.org/) — Free static hosting with a friendly editor, inspired by the old Geocities. **Free tier · 1GB storage, custom domains need a supporter plan.**
 - [Softr](https://www.softr.io/) — Builds client portals, internal tools and marketplaces on top of Airtable or Google Sheets. **Free tier · Softr branding and app limits on free.**
+- [AgencyX](https://agencyx.dev/pricing) — Website builder with hosting for small businesses, edited by clicking, with an AI assistant or from an AI agent over MCP. **Free tier · 1 editor, 10 pages, 10 blog posts and 250 MB on an AgencyX address with a badge; custom domains are paid.**
 - [Astro](https://astro.build/) — Web framework that ships zero JavaScript by default for fast content-heavy sites. **Open source · a code framework, not a visual builder.**
 - [Hugo](https://gohugo.io/) — Extremely fast Go-based static site generator for blogs, docs and portfolios. **Open source · templating takes practice.**
 
