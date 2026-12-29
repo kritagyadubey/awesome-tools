@@ -432,6 +432,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [YouTranscripts](https://www.youtranscripts.com/) — Reads, searches, translates and exports available captions from supported YouTube videos. **Free · captions depend on the source video · a free account is required for AI summaries.**
 - [Whisper](https://github.com/openai/whisper) — OpenAI's speech-to-text model you can run yourself for offline transcription and translation. **Open source · Open weights · Local/offline.**
 - [AnyScript](https://anyscript.app/) — Turns supported public video links and uploaded media into timestamped transcripts that can be reviewed and exported as TXT, SRT or WebVTT. **Free tier · free account required · daily allowance of two video analyses · Plus and Pro plans are paid.**
+- [Sora Toolbox](https://sora-toolbox.net/) — Browser-based library of 2,000 editable ecommerce photography and 15-second video storyboard prompts plus a 345-tool creative AI directory. **Free · no account required; client-side text/storyboard assembly only (does not generate video directly); ad-supported.**
 
 ### AI music and sound generation
 
