@@ -1410,6 +1410,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 <!-- verified: 2026-10-16 -->
 
 - [Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF) — Self-hosted browser suite for merging, splitting, compressing, converting, signing and OCR-ing PDFs. **Open source · Local/offline when self-hosted.**
+- [Bunny Sign PDF](https://sign.bunnypdf.com/sign-pdf/) — Places a drawn signature on a selected PDF page locally in the browser. **Free · up to 30 MB · visual signature only.**
 - [PDF24 Tools](https://www.pdf24.org/) — Large online PDF toolkit plus a free Windows desktop app (PDF24 Creator) for editing, merging and converting. **Free · web tools upload files to their servers; the desktop app keeps files local.**
 - [PDFgear](https://www.pdfgear.com/) — Desktop PDF editor for viewing, editing, converting, annotating and organizing pages. **Free · Local/offline · desktop and mobile apps only.**
 - [Sejda](https://www.sejda.com/) — Browser PDF editor for merging, splitting, compressing, signing and filling forms. **Free tier · daily task and file-size limits.**
@@ -1464,6 +1465,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [IrfanView](https://www.irfanview.com/) — Fast image viewer and batch converter with a huge format and plugin list. **Free for personal use · Windows only.**
 - [XnConvert](https://www.xnview.com/en/xnconvert/) — Batch image converter and processor supporting 500+ formats and actions. **Free for personal use · cross-platform.**
 - [TinyPNG](https://tinypng.com/) — Compresses PNG, JPEG and WebP images with smart lossy optimization. **Free tier · monthly compression limits on the web tool.**
+- [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) — Converts HEIC or HEIF photos to JPEG locally in the browser, with individual or ZIP downloads. **Free · up to 10 files, 30 MB each.**
 
 - [Bulk Resize Photos](https://bulkresizephotos.com) — Unlimited free batch image resizer with no sign-up; images are processed in your browser and never uploaded. **Free · Local/offline · 'Private — no uploading'.**
 - [imgmov Start-Image Resizer](https://imgmov.com/resize-image-for-ai-video) — Crops or pads an image to exact start-frame dimensions and downloads JPEG or PNG with an export-size check. **Free · Local/offline · No account; images stay in the browser, while the parent AI video generator sells paid exports.**
