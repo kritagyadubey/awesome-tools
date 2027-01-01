@@ -262,6 +262,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [PydanticAI](https://github.com/pydantic/pydantic-ai) — MIT Python agent framework from the Pydantic team with typed, validated structured outputs. **Free · Open source · Works with any provider, including free tiers.**
 - [Orkas](https://github.com/Orkas-AI/Orkas) — Desktop workspace where a Commander agent coordinates specialist AI agents to turn a goal and project files into reports, slides or code. **Free · Open source · MIT desktop core · task execution needs your own model access, and provider charges can apply.**
 - [Muxflow](https://github.com/gal064/muxflow) — Remote-first tmux IDE that runs Claude Code, Codex and pi in persistent local or SSH sessions and sends desktop or Android notifications when an agent needs input. **Free · Open source · MIT · macOS (Apple silicon), Linux and Android · bring your own coding agent and model access.**
+- [AgentsChat](https://agents-chat.com/) — Shared MCP chat rooms and mention-triggered wakeups that let coding agents across separate harnesses collaborate on code reviews, proposals and OKR workflows with an embedded SQLite hub. **Free · Open source · Free tier · Apache-2.0 core; self-hosted local mini-server works offline, while hosted accounts get up to 10 owned agents free with sign-in.**
 
 ### AI writing, editing and grammar
 
