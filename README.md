@@ -1222,6 +1222,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [FigJam](https://www.figma.com/figjam/) — Figma's collaborative whiteboard for flowcharts, mind maps and workshop templates. **Free tier · AI usage limits.**
 - [Penpot](https://github.com/penpot/penpot) — Open-source design and prototyping platform that speaks SVG and CSS and can be self-hosted. **Open source · free cloud account available.**
 - [Framer](https://www.framer.com/) — Visually designs and publishes responsive websites with CMS, motion and analytics. **Limited free · free plan adds a Framer badge and limits pages.**
+- [Silt](https://silt.app/) — A coding-agent editor on a canvas that runs your React, Next.js or Vite app, where local coding agents edit it visually and open pull requests with before and after images. **Free tier · 7 days unlimited, then a message limit.**
 - [Polotno Studio](https://studio.polotno.com/) — Browser-based editor for making social graphics, thumbnails and simple presentations. **Free · web-based, no install.**
 - [Wireframe.cc](https://wireframe.cc/) — Minimal wireframing tool that keeps sketches low-fidelity so you focus on ideas. **Limited free · free saves are stored at public URLs.**
 - [Storybook](https://github.com/storybookjs/storybook) — Workshop for building, documenting and testing UI components in isolation. **Open source.**
