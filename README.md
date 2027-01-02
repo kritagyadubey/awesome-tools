@@ -1310,6 +1310,7 @@ Labels are applied conservatively. Where a tool's free access is ambiguous, the 
 - [Godot](https://godotengine.org/) — Full 2D and 3D game engine with its own scene system and GDScript/C# scripting. **Open source · MIT licence, no royalties.**
 - [GDevelop](https://gdevelop.io/) — No-code game engine using event sheets for 2D games with desktop and web export. **Open source core · cloud services paid.**
 - [Defold](https://defold.com/) — Performance-focused game engine with Lua scripting, 2D strength and free cloud builds. **Open source engine · royalty-free game licence.**
+- [Space3d](https://github.com/SpaceCorps/Space3d) — Rust game engine with a 3D scene editor and WebAssembly export for WebGPU and WebGL2 browsers. **Open source · Apache-2.0 licence.**
 - [Phaser](https://phaser.io/) — Fast 2D HTML5 game framework rendering with WebGL and Canvas. **Open source.**
 - [Tiled](https://www.mapeditor.org/) — General-purpose tile map editor that exports maps to many engines. **Open source.**
 - [Piskel](https://www.piskelapp.com/) — Browser and desktop pixel-art editor for sprites, spritesheets and animated GIFs. **Open source.**
