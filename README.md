@@ -2020,6 +2020,7 @@ Lesser-known tools that quietly solve a real problem. All verified to the same s
 - [SpeakerEject Stereo Speaker Test](https://speakereject.com/speaker-test/) — Plays separate left and right reference signals so you can confirm where stereo audio is routed. **Free · no account or microphone · a listening check only; it cannot measure speaker performance.**
 - [Poople Solver](https://pooplepractice.com/solver/) — Reveals a letter hint, the next valid move or a shortest route from a supported four-letter word to POOP. **Free · no signup · only English four-letter words in the tool's dictionary.**
 - [Agent Desk](https://yellowstake.com/tools/agent-desk) — Tells US insurance agents whether they can call, autodial or text a lead and cites the rule behind each answer. **Free · Open source · MIT code with CC BY 4.0 rules data · no account · a planning aid for US outreach, not legal advice.**
+- [DIYPets](https://github.com/smresponsibilities/diypets) — Draw a pixel pet in the sprite editor and let it roam your desktop alongside the built-in animals. **Free · Open source · native Wayland positioning is not supported.**
 - [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) — Browser extension that records viewing and reading progress in a local history with optional tracker synchronization. **Open source · GPL-3.0 · source build required for Chromium and Firefox; a desktop app is planned.**
 
 ## Popular Free Alternatives
